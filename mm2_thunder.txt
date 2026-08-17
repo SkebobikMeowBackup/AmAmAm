@@ -1,4 +1,4 @@
-local response = game:HttpGet("https://raw.githubusercontent.com/SkebobikMeowBackup/AmAmAm/main/loader.lua")
+local response = game:HttpGet("https://raw.githubusercontent.com/thunderXhub/ThunderXHUB/refs/heads/main/loader")
 
 -- Убираем пробелы, переносы строк и т.п.
 response = response:gsub("%s+", "")
