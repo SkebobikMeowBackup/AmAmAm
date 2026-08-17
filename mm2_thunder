@@ -1,0 +1,11 @@
+local response = game:HttpGet("https://raw.githubusercontent.com/SkebobikMeowBackup/AmAmAm/main/loader.lua")
+
+-- Убираем пробелы, переносы строк и т.п.
+response = response:gsub("%s+", "")
+
+-- Если на GitHub стоит 0 — полностью прекращаем выполнение
+if response == "0" then
+    return
+end
+
+-- Если значение любое другое — продолжаем выполнение основного скрипта
